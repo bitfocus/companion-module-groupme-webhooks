@@ -1,26 +1,34 @@
 {
-  "name": "groupme-webhooks",
-  "version": "1.0.1",
-  "api_version": "1.0.0",
-  "manufacturer": "Microsoft",
-  "product": "GroupMe",
-  "shortname": "groupme",
-  "keywords": [
-    "Webhooks"
-  ],
-  "description": "Module to send messages to GroupMe",
-  "homepage": "https://github.com/bitfocus/companion-module-groupme-webhooks",
-  "bugs": {
-    "url": "https://github.com/bitfocus/companion-module-groupme-webhooks/issues"
-  },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/bitfocus/companion-module-groupme-webhooks.git"
-  },
-  "main": "index.js",
-  "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  },
-  "author": "Darin Pope <darin@planetpope.com>",
-  "license": "MIT"
+	"name": "groupme-webhooks",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
+	"scripts": {
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
+	},
+	"author": "Darin Pope <darin@planetpope.com>",
+	"license": "MIT",
+	"homepage": "https://github.com/bitfocus/companion-module-groupme-webhooks#readme",
+	"bugs": {
+		"url": "https://github.com/bitfocus/companion-module-groupme-webhooks/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/bitfocus/companion-module-groupme-webhooks.git"
+	},
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
+	},
+	"dependencies": {
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
